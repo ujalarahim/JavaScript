@@ -1,0 +1,137 @@
+// let arr = ["car", "bike", "truck"]
+
+//pop is used to remove last element of array
+
+// arr.pop()
+// console.log(arr)
+
+//shift is used to remove first element of arrayarray 
+// arr.shift()
+
+
+//push is used to add element at end of array
+
+// arr.push("duck")
+// console.log(arr);
+
+//unshift is used to add element at first
+// arr.unshift("plane")
+// console.log(arr);
+
+//reverse  reverse elements of arry
+
+// arr.reverse()
+// console.log(arr);
+
+//indexOf is used to check index
+
+// console.log(arr.indexOf("car"));
+
+//slice Returns a portion (copy) of an array not change orginal array
+
+let arr2 = [1,2,3,4,5,6,7,8,9,0]
+//          0 1 2 3 4 5 6 7 8 9
+// console.log(arr2.slice(1,3));
+
+//splice Adds, removes, or replaces elements,,,,change original array
+
+// console.log(arr2.splice(3,3));
+// console.log(arr2.splice(3,3,"mango","car",500));
+// console.log(arr2);
+
+//concat is used to combine two or more arrays
+
+// let newArr = arr.concat(arr2)
+// console.log(newArr);
+
+//destructring extract values from arrays or properties from objects into separate variables.
+
+let arr = ["car", "bike", "truck"]
+
+// console.log(arr[0]);
+// console.log(arr[1]);
+// console.log(arr[2]); //x
+
+//here destructring
+// let user=["jhon",22,"gilgit"]
+
+// let [name,age,city] = user
+
+// function userInfo(){
+//     console.log(name,age,city);
+// }
+
+// userInfo()
+
+
+//rest paremeters
+
+// let [first,...rest] = arr
+// console.log(first);
+// console.log(rest);
+
+
+//________________________________________________________________________________________________
+
+//objects An object is a collection of 
+// key-value pairs used to store related data.
+
+//sepread oprators The spread operator (...) is used to expand arrays or objects.
+
+// let father = {
+//     name:"jhon",
+//     age:20,
+//     city:"gilgit"
+// }
+
+// let qualitys ={
+//     ...father,
+//     hobbies:"reading books",
+//     hight: 23,
+//     width:30
+// }
+
+
+// console.log(father,"father arry");
+// console.log(qualitys);
+
+// const user = {
+//     name:"alex",
+//     age:22,
+//     city: "gilgit"
+// }
+
+// let values =user.name
+// console.log(values);
+
+// let a = user["city"]
+// console.log(a);
+
+
+//destructring Object destructuring is a way to 
+// extract properties from an object and store them in variables.
+// let {name,age,city} = user;
+
+// console.log(name,"destructure values");
+// console.log(`my name is ${name} and my age is ${age} and i live in ${city}`);
+
+
+//functions
+
+// 3 types of functions
+
+// 1. function declaration function is declared using the function keyword.
+// 2. function expression A function is assigned to a variable.
+// 3. arrow function Arrow functions were introduced in ES6 and provide a shorter syntax.
+
+function greet(){
+
+}
+
+const greet2 = ()=>{
+
+}
+
+()=>{
+
+}

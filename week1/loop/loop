@@ -1,0 +1,14 @@
+/*JavaScript Loops
+
+Loops are used to repeat a block of code multiple times until a condition becomes false.
+
+JavaScript provides several types of loops:
+
+for loop
+while loop
+do...while loop
+for...of loop
+for...in loop
+for (let i = 1; i <= 5; i++) {
+  console.log(i);
+}

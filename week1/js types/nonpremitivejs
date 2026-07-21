@@ -1,0 +1,80 @@
+//arrays | objects | functions  15/7/2026
+
+//array
+
+// alert("hello")
+
+// let fruites = ["apple", "banana", "kewi"]
+// // console.log(fruites);
+
+// // const app = fruites[0];
+// // const ban= fruites[1];
+// // const kw= fruites[2];
+
+// // console.log(app);
+// // console.log(ban);
+// // console.log(kw);
+
+// //push()
+// fruites.push("orange");
+
+// console.log(fruites);
+
+// //pop()
+// fruites.pop();
+
+// console.log(fruites);
+
+//objects
+
+let obj = {
+    name: "ujala",
+    class: "1year",
+    city:"gilgit",
+    isStudent: true,
+    age:12
+
+}
+
+// console.log(obj);
+
+// console.log(obj.isStudent);
+// console.log(obj.name);
+
+
+// console.log(obj["age"]);
+// console.log(obj["city"]);
+
+
+function greet(){
+    console.log("hello welcom to uconnect");
+
+}
+
+greet()
+
+
+function add(a,b){
+    console.log(a+b);
+
+}
+
+add(2,1)
+
+function greetStudents(name){
+    console.log("hello welcome to my house   " + name);
+
+
+}
+
+greetStudents("ujala");
+greetStudents("jon")
+
+
+
+function dayandNighnt(day=true){
+    console.log("hello this is " + day);
+
+}
+
+dayandNighnt()
